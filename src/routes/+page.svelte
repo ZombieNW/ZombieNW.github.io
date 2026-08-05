@@ -73,9 +73,9 @@
 	<a href="https://youtube.com/ZombieNW" class="text-6xl font-bold">Videos</a>
 
 	<div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 m-8 mb-20">
+		<YouTubeVideo videoID="Nv32CjBXOu8" />
 		<YouTubeVideo videoID="U0AWPiN0Sq8" />
 		<YouTubeVideo videoID="0DeXNBOuRDo" />
-		<YouTubeVideo videoID="dTg56eE8_TI" />
 	</div>
 
 	<h1 class="text-6xl font-bold">About Me</h1>
