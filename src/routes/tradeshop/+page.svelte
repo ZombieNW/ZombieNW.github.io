@@ -15,7 +15,7 @@
 
 <Header />
 
-<ProjectHero title="TradeShop" img="./assets/tradeshop/icon.png" color="blue" />
+<ProjectHero title="TradeShop" img="./assets/tradeshop/icon.png" color="amber" />
 
 <div class="mx-4 md:mx-12 lg:w-2/3 lg:mx-auto">
 	<h1 class="text-5xl md:text-6xl font-bold">TradeShop</h1>
@@ -45,7 +45,7 @@
 			Note! ItemName must be a valid
 			<a
 				href="https://jd.papermc.io/paper/1.21.1/org/bukkit/Material.html"
-				class="text-blue-300 hover:text-blue-200 underline underline-offset-2 transition-colors duration-200"
+				class="text-amber-300 hover:text-amber-200 underline underline-offset-2 transition-colors duration-200"
 				>Bukkit Material</a
 			>. Case/space doesn't matter.
 		</li>
@@ -66,6 +66,6 @@
 		desc="Download from Modrinth"
 		link="https://modrinth.com/plugin/znw-tradeshop"
 		img="./assets/tradeshop/icon.png"
-		color="blue"
+		color="amber"
 	/>
 </div>

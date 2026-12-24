@@ -35,7 +35,7 @@
 		<ProjectCard
 			title="TradeShop"
 			description="A simple, no-nonsense item trade chest shop plugin for Minecraft."
-			color="blue"
+			color="amber"
 			img="./assets/tradeshop/icon.png"
 			link="/tradeshop"
 		/>
