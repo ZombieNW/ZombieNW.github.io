@@ -3,6 +3,8 @@
 	import YouTubeVideo from '#lib/components/YouTubeVideo.svelte';
 	import ProjectCard from '#lib/components/ProjectCard.svelte';
 	import IconLinks from '#lib/components/IconLinks.svelte';
+
+	let { data } = $props();
 </script>
 
 <svelte:head>
@@ -73,9 +75,9 @@
 	<a href="https://youtube.com/ZombieNW" class="text-6xl font-bold">Videos</a>
 
 	<div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 m-8 mb-20">
-	    <YouTubeVideo videoID="tMJz2bkfZq8" />
-		<YouTubeVideo videoID="Nv32CjBXOu8" />
-		<YouTubeVideo videoID="U0AWPiN0Sq8" />
+		{#each data.latestVideos as videoId}
+			<YouTubeVideo videoID={videoId} />
+		{/each}
 	</div>
 
 	<h1 class="text-6xl font-bold">About Me</h1>
