@@ -1,1 +1,0 @@
-import{C as e,x as t}from"../chunks/tJD9lN7W.js";import"../chunks/iXVUVqGE.js";var n=e(`<head><meta http-equiv="refresh" content="0;URL=https://zombienw.com"/></head>`);function r(e){var r=n();t(e,r)}export{r as component};

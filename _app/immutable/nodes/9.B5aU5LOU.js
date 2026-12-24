@@ -1,0 +1,1 @@
+import{S as e,w as t}from"../chunks/B5Ru9YKU.js";import"../chunks/BDKJrhAs.js";var n=t(`<head><meta http-equiv="refresh" content="0;URL=https://onyx.zombienw.com/"/></head>`);function r(t){var r=n();e(t,r)}export{r as component};
