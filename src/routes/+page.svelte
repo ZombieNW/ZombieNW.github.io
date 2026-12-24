@@ -74,9 +74,11 @@
 
 	<a href="https://youtube.com/ZombieNW" class="text-6xl font-bold">Videos</a>
 
-	<div class="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3 my-8 mb-20">
-		{#each data.latestVideos as videoId}
-			<YouTubeVideo videoID={videoId} />
+	<div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 my-8 mb-20">
+		{#each data.latestVideos as videoId, i}
+			<div class={i === 0 ? 'md:col-span-2 lg:row-span-2' : ''}>
+				<YouTubeVideo videoID={videoId} class={i === 0 ? 'lg:h-full' : ''} />
+			</div>
 		{/each}
 	</div>
 
