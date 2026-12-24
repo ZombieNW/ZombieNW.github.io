@@ -27,18 +27,12 @@
 		>
 	</p>
 
-	<h2 class="text-3xl font-bold mt-8 mb-3 text-gray-100">
-		<a
-			href="https://poker.zombienw.com"
-			class="hover:text-blue-300 transition-colors duration-300"
-			>Play Online</a
-		>
-	</h2>
+	<h2 class="text-3xl font-bold mt-8 mb-3 text-gray-100">Play Online</h2>
 	<div class="text-center my-6 md:hidden block">
 		<p class="text-lg text-gray-300">Sorry, this game is not available on mobile.</p>
 	</div>
-	<div class="w-full max-w-3xl mx-auto md:block hidden my-4">
-		<PlayIFrame />
+	<div class="w-full max-w-2/3 mx-auto md:block hidden my-4">
+		<PlayIFrame color="green" />
 		<h3 class="mt-6 mb-2 text-2xl font-bold">Controls</h3>
 		<ul class="list-disc list-inside space-y-1 text-lg text-gray-300">
 			<li>1, 2, 3, 4, 5 - Hold Cards</li>
@@ -54,22 +48,22 @@
 	<div class="text-lg text-gray-300 flex flex-col gap-1.5">
 		<a
 			href="https://opengameart.org/content/pixel-art-slot-machine"
-			class="hover:text-blue-300 transition-colors duration-300 w-fit"
+			class="hover:text-green-300 transition-colors duration-300 w-fit"
 			>Slot Machine Symbols by Vircon32; CC BY 4.0</a
 		>
 		<a
 			href="https://kenney.nl/assets/playing-cards-pack"
-			class="hover:text-blue-300 transition-colors duration-300 w-fit"
+			class="hover:text-green-300 transition-colors duration-300 w-fit"
 			>Playing Card Textures by Kenney; CC0</a
 		>
 		<a
 			href="https://github.com/ZombieNW/PokerMachine"
-			class="hover:text-blue-300 transition-colors duration-300 w-fit"
+			class="hover:text-green-300 transition-colors duration-300 w-fit"
 			>Soundtrack by ZombieNW; CC BY 4.0</a
 		>
 		<a
 			href="https://github.com/ZombieNW/PokerMachine"
-			class="hover:text-blue-300 transition-colors duration-300 w-fit mt-1"
+			class="hover:text-green-300 transition-colors duration-300 w-fit mt-1"
 			>Additional Textures & Programming by ZombieNW</a
 		>
 	</div>

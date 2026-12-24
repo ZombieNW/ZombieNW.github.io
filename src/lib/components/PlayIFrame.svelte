@@ -1,8 +1,11 @@
 <script>
-	let { src = 'https://poker.zombienw.com', title = 'Poker Machine' } = $props();
+	import { getColors } from '#lib/colors.js';
+
+	let { src = 'https://poker.zombienw.com', title = 'Poker Machine', color = 'white' } = $props();
 
 	let isPlaying = $state(false);
 	let container = $state();
+	let colors = $derived(getColors(color));
 
 	function handlePlay() {
 		isPlaying = true;
@@ -17,8 +20,12 @@
 	}
 </script>
 
-<div class="flex flex-col w-full gap-2" bind:this={container}>
-	<div class="relative w-full bg-black aspect-video rounded-xl overflow-hidden outline-2 outline-white/10">
+<div class="flex flex-col w-full gap-2">
+	<div
+		class="relative w-full bg-black aspect-video rounded-xl overflow-hidden border-2 shadow-lg"
+		style="border-color: {colors.border};"
+		bind:this={container}
+	>
 		{#if !isPlaying}
 			<button
 				class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-20 h-20 bg-white/90 hover:bg-white rounded-full cursor-pointer flex items-center justify-center transition-all duration-300 hover:scale-110 shadow-xl"
@@ -40,13 +47,15 @@
 		{/if}
 	</div>
 	<div
-		class="bg-gray-900 border-2 border-white/10 px-6 py-3 flex items-center justify-between rounded-xl"
+		class="border-2 px-6 py-3 flex items-center justify-between rounded-xl shadow-lg"
+		style="background-color: {colors.bg}; border-color: {colors.border};"
 	>
-		<span class="text-xl font-bold">{title}</span>
+		<a class="text-xl font-bold transition-colors duration-300 hover:underline" href={src}>{title}</a>
 		<div class="flex items-center gap-3">
 			<button
 				onclick={isPlaying ? () => (isPlaying = false) : handlePlay}
-				class="flex items-center gap-2 px-4 py-2 bg-gray-800 hover:bg-gray-700 text-white rounded-lg transition-colors duration-200 cursor-pointer"
+				class="flex items-center gap-2 px-4 py-2 border-2 text-white rounded-lg transition-all duration-200 hover:scale-[103%] cursor-pointer"
+				style="background-color: {colors.bg}; border-color: {colors.border};"
 				aria-label={isPlaying ? `Stop ${title}` : `Play ${title}`}
 			>
 				{#if isPlaying}
@@ -63,7 +72,8 @@
 			</button>
 			<button
 				onclick={toggleFullscreen}
-				class="flex items-center gap-2 px-4 py-2 bg-gray-800 hover:bg-gray-700 text-white rounded-lg transition-colors duration-200 cursor-pointer"
+				class="flex items-center gap-2 px-4 py-2 border-2 text-white rounded-lg transition-all duration-200 hover:scale-[103%] cursor-pointer"
+				style="background-color: {colors.bg}; border-color: {colors.border};"
 				aria-label="Toggle fullscreen"
 			>
 				<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4">
