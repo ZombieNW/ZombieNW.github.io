@@ -64,7 +64,7 @@
 	<a
 		href="/projects"
 		class="flex flex-col border-2 p-4 rounded-xl hover:-translate-y-2 transition-all
-	duration-300 overflow-hidden bg-gray-800 border-gray-700 my-8 mb-20"
+	duration-300 overflow-hidden bg-gray-700/20 border-gray-700 my-8 mb-20"
 	>
 		<div class="flex">
 			<h1 class="text-4xl font-bold">More Projects</h1>
