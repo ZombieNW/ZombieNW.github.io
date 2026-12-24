@@ -14,9 +14,9 @@
 	</div>
 
 	<div
-		class="relative z-10 flex h-full w-full flex-col items-center justify-center gap-6 px-4 md:flex-row md:justify-between md:px-12 lg:w-4/5 lg:mx-auto lg:px-0"
+		class="relative z-10 flex h-full w-full flex-col items-center justify-center gap-6 px-4 pt-12 md:pt-0 md:flex-row md:justify-between md:px-12 lg:w-4/5 lg:mx-auto lg:px-0"
 	>
-		<div class="text-center md:h-2/3 md:text-left">
+		<div class="text-center md:text-left">
 			<h2
 				class="text-3xl font-black text-outline leading-tight md:text-[clamp(2.5rem,5vw,4.5rem)] md:leading-tight drop-shadow-2xl"
 			>
@@ -34,7 +34,7 @@
 			</h3>
 		</div>
 
-		<div class="mt-6 flex justify-center md:mt-0 md:h-2/3 md:ml-auto md:justify-end">
+		<div class="mt-6 flex justify-center md:mt-0 md:ml-auto md:justify-end">
 			<img
 				src="/logo.png"
 				class="aspect-square h-[30vw] w-[30vw] min-h-[140px] min-w-[140px] max-h-[200px] max-w-[200px] md:h-[clamp(9.1rem,17vw,16.5rem)] md:w-[clamp(9.1rem,17vw,16.5rem)] md:min-h-0 md:min-w-0 md:max-h-none md:max-w-none drop-shadow-[0_0_15px_rgba(168,85,247,0.4)]"

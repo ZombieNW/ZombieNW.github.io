@@ -1,8 +1,8 @@
 <script>
 	import Hero from '#lib/components/Hero.svelte';
+	import Header from '#lib/components/Header.svelte';
 	import YouTubeVideo from '#lib/components/YouTubeVideo.svelte';
 	import ProjectCard from '#lib/components/ProjectCard.svelte';
-	import IconLinks from '#lib/components/IconLinks.svelte';
 
 	let { data } = $props();
 </script>
@@ -11,9 +11,9 @@
 	<title>ZombieNW</title>
 </svelte:head>
 
-<Hero />
+<Header />
 
-<IconLinks />
+<Hero />
 
 <div class="mx-4 md:mx-12 lg:w-4/5 lg:mx-auto">
 	<a href="/projects" class="text-6xl font-bold">Projects</a>
