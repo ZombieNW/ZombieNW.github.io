@@ -16,21 +16,21 @@
 <ProjectHero img="./assets/dolosdaily/logo.png" color="white" />
 
 <div class="mx-4 md:mx-12 lg:w-2/3 lg:mx-auto">
-	<h1 class="text-6xl font-bold">Dolos Daily</h1>
+	<h1 class="text-5xl md:text-6xl font-bold">Dolos Daily</h1>
 
-	<h2 class="text-3xl font-bold mt-6 mb-2 text-gray-100">About</h2>
-	<p class="text-lg text-gray-300">
+	<h2 class="text-3xl font-bold mt-8 mb-3 text-gray-100">About</h2>
+	<p class="text-lg leading-relaxed text-gray-300">
 		Dolos Daily is an AI-Powered fake news website made for educational/demonstrational purposes.
 		The website was developed in SvelteKit and Node.JS. It uses LLAMA-Node to generate news articles
 		and the Unsplash API to find thumbnails. The article subjects are pulled from a static list of
 		topics.
 	</p>
 
-	<h2 class="text-3xl font-bold mt-6 mb-2 text-gray-100">Website</h2>
+	<h2 class="text-3xl font-bold mt-8 mb-3 text-gray-100">Website</h2>
 	<Button href="https://dd.zombienw.com/" text="Dolos Daily Website" color="white" />
 
-	<h2 class="text-3xl font-bold mt-6 mb-2 text-gray-100">Video</h2>
-	<div class="w-full md:w-1/2 m-4">
+	<h2 class="text-3xl font-bold mt-8 mb-3 text-gray-100">Video</h2>
+	<div class="w-full md:w-1/2 my-4">
 		<YouTubeVideo videoID="0DeXNBOuRDo" />
 	</div>
 </div>
