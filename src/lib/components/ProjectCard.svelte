@@ -1,10 +1,12 @@
 <script>
-	export var title = 'Title';
-	export var description = 'Description';
-	export var img = 'https://placehold.co/600x400';
-	export var year = '';
-	export var color = 'white';
-	export var link = '#';
+	let { 
+		title = 'Title', 
+		description = 'Description', 
+		img = 'https://placehold.co/600x400', 
+		year = '', 
+		color = 'white', 
+		link = '#' 
+	} = $props();
 
 	const colorMap = {
 		green: { bg: 'rgb(34 197 94 / 0.2)', border: 'rgb(34 197 94 / 0.3)' },
@@ -27,14 +29,14 @@
 	href={link}
 	class="flex flex-col border-2 p-4 rounded-xl aspect-square md:aspect-video hover:scale-[103%] transition-all
 	duration-300 overflow-hidden"
-	style="background-color: {colorMap[color].bg}; border-color: {colorMap[color].border}"
+	style="background-color: {colorMap[color]?.bg || colorMap.white.bg}; border-color: {colorMap[color]?.border || colorMap.white.border}"
 >
 	<div class="flex">
 		<h1 class="text-4xl font-bold">{title}</h1>
 		{#if year}
 			<p
 				class="ml-auto text-gray-300 border-2 rounded-xl py-2 px-4 md:block hidden"
-				style="border-color: {colorMap[color].border};"
+				style="border-color: {colorMap[color]?.border || colorMap.white.border};"
 			>
 				{year}
 			</p>

@@ -1,5 +1,5 @@
 <script>
-	import Space from '$lib/components/Space.svelte';
+	import Space from '#lib/components/Space.svelte';
 </script>
 
 <div class="relative h-[70vh] w-full overflow-hidden bg-gray-950">

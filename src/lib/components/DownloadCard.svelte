@@ -1,11 +1,13 @@
 <script>
-	export let direction = 'left';
-	export let title = 'Title';
-	export let desc = 'Description';
-	export let link = '';
-	export let img = 'https://placehold.co/600x400';
-	export let downloadtext = 'Download';
-	export let color = 'white';
+	let { 
+		direction = 'left', 
+		title = 'Title', 
+		desc = 'Description', 
+		link = '', 
+		img = 'https://placehold.co/600x400', 
+		downloadtext = 'Download', 
+		color = 'white' 
+	} = $props();
 
 	const colorMap = {
 		green: { bg: 'rgb(34 197 94 / 0.2)', border: 'rgb(34 197 94 / 0.3)' },
@@ -17,19 +19,17 @@
 		purple: { bg: 'rgb(168 85 247 / 0.2)', border: 'rgb(168 85 247 / 0.3)' }
 	};
 
-	$: colors = colorMap[color] || colorMap.white;
-	$: isRight = direction === 'right';
+	let colors = $derived(colorMap[color] || colorMap.white);
+	let isRight = $derived(direction === 'right');
 </script>
 
 <div
 	class="project-card flex flex-col items-start gap-3 p-5 m-6 h-96 shadow-lg border-2 rounded-xl transition-transform duration-500 hover:scale-[1.01]"
 	style="background-color: {colors.bg}; border-color: {colors.border};"
 >
-	<div class="w-full flex items-center justify-center h-full" class:flex-row-reverse={isRight}>
+	<div class="w-full flex items-center justify-center h-full {isRight ? 'flex-row-reverse' : ''}">
 		<div
-			class="md:w-1/2 mx-auto text-center md:text-left"
-			class:pl-4={isRight}
-			class:pr-4={!isRight}
+			class="md:w-1/2 mx-auto text-center md:text-left {isRight ? 'pl-4' : 'pr-4'}"
 		>
 			<h2 class="text-4xl font-bold py-2">{title}</h2>
 			<p class="text-l pb-6">{desc}</p>

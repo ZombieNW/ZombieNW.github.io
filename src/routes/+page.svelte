@@ -1,8 +1,8 @@
 <script>
-	import Hero from '$lib/components/Hero.svelte';
-	import YouTubeVideo from '$lib/components/YouTubeVideo.svelte';
-	import ProjectCard from '$lib/components/ProjectCard.svelte';
-	import IconLinks from '$lib/components/IconLinks.svelte';
+	import Hero from '#lib/components/Hero.svelte';
+	import YouTubeVideo from '#lib/components/YouTubeVideo.svelte';
+	import ProjectCard from '#lib/components/ProjectCard.svelte';
+	import IconLinks from '#lib/components/IconLinks.svelte';
 </script>
 
 <svelte:head>

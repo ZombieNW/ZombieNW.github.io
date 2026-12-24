@@ -1,7 +1,5 @@
 <script>
-	export let text = '';
-	export let href = '';
-	export let color = '';
+	let { text = '', href = '', color = '' } = $props();
 
 	const colorMap = {
 		green: { bg: 'rgb(34 197 94 / 0.2)', border: 'rgb(34 197 94 / 0.3)' },
@@ -17,5 +15,4 @@
 <a
 	{href}
 	class="flex items-center justify-center gap-2 border rounded-xl px-4 py-2 hover:scale-[103%] transition-all duration-300 w-64 mx-2 my-4"
-	style="background-color: {colorMap[color].bg}; border-color: {colorMap[color].border}">{text}</a
->
+	style="background-color: {colorMap[color]?.bg || colorMap.white.bg}; border-color: {colorMap[color]?.border || colorMap.white.border}">{text}</a>

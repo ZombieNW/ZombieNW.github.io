@@ -1,9 +1,7 @@
 <script>
-	import Space from '$lib/components/Space.svelte';
+	import Space from '#lib/components/Space.svelte';
 
-	export var title = '';
-	export var img = '';
-	export var color = '';
+	let { title = '', img = '', color = '' } = $props();
 
 	const colorMap = {
 		green: 'rgb(34 197 94 / 0.4)',
@@ -26,7 +24,7 @@
 	<div class="absolute inset-0 z-0">
 		<div
 			class="absolute inset-0 bg-linear-to-b from-transparent via-transparent to-gray-950"
-			style="background-color: {colorMap[color]}"
+			style="background-color: {colorMap[color] || colorMap.white}"
 		></div>
 
 		<Space backgroundColor="transparent" class="h-full w-full opacity-80" />

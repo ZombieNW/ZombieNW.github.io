@@ -1,8 +1,8 @@
 <script>
-	import ProjectHero from '$lib/components/ProjectHero.svelte';
-	import Header from '$lib/components/Header.svelte';
-	import YouTubeVideo from '$lib/components/YouTubeVideo.svelte';
-	import DownloadCard from '$lib/components/DownloadCard.svelte';
+	import ProjectHero from '#lib/components/ProjectHero.svelte';
+	import Header from '#lib/components/Header.svelte';
+	import YouTubeVideo from '#lib/components/YouTubeVideo.svelte';
+	import DownloadCard from '#lib/components/DownloadCard.svelte';
 </script>
 
 <svelte:head>

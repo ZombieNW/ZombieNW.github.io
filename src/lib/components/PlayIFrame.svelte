@@ -1,9 +1,8 @@
 <script>
-	export let src = 'https://poker.zombienw.com';
-	export let title = 'Poker Machine';
+	let { src = 'https://poker.zombienw.com', title = 'Poker Machine' } = $props();
 
-	let isPlaying = false;
-	let container;
+	let isPlaying = $state(false);
+	let container = $state();
 
 	function handlePlay() {
 		isPlaying = true;
@@ -23,7 +22,7 @@
 		{#if !isPlaying}
 			<button
 				class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-20 h-20 bg-white/90 hover:bg-white rounded-full cursor-pointer flex items-center justify-center transition-all duration-300 hover:scale-110 shadow-xl"
-				on:click={handlePlay}
+				onclick={handlePlay}
 				aria-label="Play"
 			>
 				<svg viewBox="0 0 24 24" fill="currentColor" class="w-9 h-9 text-gray-800">
@@ -46,7 +45,7 @@
 		<h1 class="text-xl font-bold">{title}</h1>
 		<div class="flex items-center gap-4">
 			<button
-				on:click={isPlaying ? () => (isPlaying = false) : handlePlay}
+				onclick={isPlaying ? () => (isPlaying = false) : handlePlay}
 				class="flex items-center gap-2 px-4 py-2 bg-gray-800 hover:bg-gray-600 text-white rounded-lg transition-colors duration-200 cursor-pointer"
 				aria-label="Toggle fullscreen"
 			>
@@ -56,7 +55,7 @@
 				<span class="font-medium">Stop</span>
 			</button>
 			<button
-				on:click={toggleFullscreen}
+				onclick={toggleFullscreen}
 				class="flex items-center gap-2 px-4 py-2 bg-gray-800 hover:bg-gray-600 text-white rounded-lg transition-colors duration-200 cursor-pointer"
 				aria-label="Toggle fullscreen"
 			>

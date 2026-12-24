@@ -1,7 +1,7 @@
 <script>
-	import ProjectHero from '$lib/components/ProjectHero.svelte';
-	import Header from '$lib/components/Header.svelte';
-	import PlayIFrame from '$lib/components/PlayIFrame.svelte';
+	import ProjectHero from '#lib/components/ProjectHero.svelte';
+	import Header from '#lib/components/Header.svelte';
+	import PlayIFrame from '#lib/components/PlayIFrame.svelte';
 </script>
 
 <svelte:head>

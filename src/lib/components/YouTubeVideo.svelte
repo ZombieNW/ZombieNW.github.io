@@ -1,5 +1,5 @@
 <script>
-	export var videoID = '';
+	let { videoID = '' } = $props();
 </script>
 
 <iframe

@@ -1,6 +1,6 @@
 <script>
-	import ProjectCard from '$lib/components/ProjectCard.svelte';
-	import Header from '$lib/components/Header.svelte';
+	import ProjectCard from '#lib/components/ProjectCard.svelte';
+	import Header from '#lib/components/Header.svelte';
 </script>
 
 <svelte:head>
