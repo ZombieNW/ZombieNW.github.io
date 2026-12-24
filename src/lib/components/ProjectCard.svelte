@@ -26,6 +26,7 @@
 
 <a
 	href={link}
+	target="_self"
 	class="flex flex-col gap-3 border-2 p-5 rounded-xl min-h-56 hover:-translate-y-2 transition-all
 	duration-300 overflow-hidden"
 	style="background-color: {colorMap[color]?.bg || colorMap.white.bg}; border-color: {colorMap[color]?.border || colorMap.white.border}"
