@@ -16,7 +16,7 @@
 <Hero />
 
 <div class="mx-4 md:mx-12 lg:w-4/5 lg:mx-auto">
-	<a href="/projects" class="text-6xl font-bold">Projects</a>
+	<a href="/projects" target="_self" class="text-5xl md:text-6xl font-bold">Projects</a>
 	<div class="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3 my-8">
 		<ProjectCard
 			title="ArchOpen"
@@ -35,7 +35,7 @@
 		<ProjectCard
 			title="TradeShop"
 			description="A simple, no-nonsense item trade chest shop plugin for Minecraft."
-			color="amber"
+			color="blue"
 			img="./assets/tradeshop/icon.png"
 			link="/tradeshop"
 		/>
@@ -63,16 +63,15 @@
 	</div>
 	<a
 		href="/projects"
-		class="flex flex-col border-2 p-4 rounded-xl hover:-translate-y-2 transition-all
+		target="_self"
+		class="flex flex-col gap-1 border-2 p-5 rounded-xl hover:-translate-y-2 transition-all
 	duration-300 overflow-hidden bg-gray-700/20 border-gray-700 my-8 mb-20"
 	>
-		<div class="flex">
-			<h1 class="text-4xl font-bold">More Projects</h1>
-		</div>
-		<p class="text-gray-300">See a more complete list of things I've made.</p>
+		<h2 class="text-3xl md:text-4xl font-bold">More Projects</h2>
+		<p class="text-lg text-gray-300">See a more complete list of things I've made.</p>
 	</a>
 
-	<a href="https://youtube.com/ZombieNW" class="text-6xl font-bold">Videos</a>
+	<a href="https://youtube.com/ZombieNW" class="text-5xl md:text-6xl font-bold">Videos</a>
 
 	<div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 my-8 mb-20">
 		{#each data.latestVideos as videoId, i}
@@ -82,8 +81,8 @@
 		{/each}
 	</div>
 
-	<h1 class="text-6xl font-bold">About Me</h1>
-	<div class="w-full md:flex items-center justify-center">
+	<h2 class="text-5xl md:text-6xl font-bold">About Me</h2>
+	<div class="w-full md:flex items-center justify-center my-8">
 		<div class="flex justify-center items-center md:mr-12 md:w-1/3 w-full">
 			<img
 				src="profile.png"
@@ -92,17 +91,18 @@
 			/>
 		</div>
 		<div class="md:flex-1 md:m-0 m-4">
-			<h1 class="md:text-6xl text-4xl font-extrabold text-center md:text-left">
+			<h3 class="md:text-6xl text-4xl font-extrabold text-center md:text-left">
 				Hi, it's me, ZombieNW!
-			</h1>
-			<p class="text-2xl indent-8 mt-2 text-gray-300">
+			</h3>
+			<p class="text-2xl indent-8 mt-4 leading-relaxed text-gray-300">
 				I'm a computer science student always working on <i>something</i>. I've been programming,
 				making YouTube videos, and playing piano since I was about 10 years old. I still love doing
 				all these things! <br /> <br />
 				Contact me at
 				<a
 					href="mailto:zombienw@gmail.com"
-					class="hover:text-blue-300 transition-colors duration-300">zombienw@gmail.com</a
+					class="text-blue-300 hover:text-blue-200 underline underline-offset-2 transition-colors duration-300"
+					>zombienw@gmail.com</a
 				>
 			</p>
 		</div>

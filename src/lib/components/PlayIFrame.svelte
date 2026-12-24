@@ -40,7 +40,7 @@
 		{/if}
 	</div>
 	<div
-		class="bg-gray-900 border border-white/10 px-6 py-3 flex items-center justify-between rounded-xl"
+		class="bg-gray-900 border-2 border-white/10 px-6 py-3 flex items-center justify-between rounded-xl"
 	>
 		<span class="text-xl font-bold">{title}</span>
 		<div class="flex items-center gap-3">

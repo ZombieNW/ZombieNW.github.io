@@ -1,30 +1,17 @@
 <script>
 	import Space from '#lib/components/Space.svelte';
+	import { getColors } from '#lib/colors.js';
 
-	let { title = '', img = '', color = '' } = $props();
+	let { title = '', img = '', color = 'white' } = $props();
 
-	const colorMap = {
-		green: 'rgb(34 197 94 / 0.4)',
-		red: 'rgb(239 68 68 / 0.4)',
-		blue: 'rgb(59 130 246 / 0.4)',
-		amber: 'rgb(245 158 11 / 0.4)',
-		white: 'rgb(255 255 255 / 0.4)',
-		black: 'rgb(0 0 0 / 0.4)',
-		purple: 'rgb(168 85 247 / 0.4)',
-		pink: 'rgb(236 72 153 / 0.4)',
-		indigo: 'rgb(99 102 241 / 0.4)',
-		teal: 'rgb(20 184 166 / 0.4)',
-		cyan: 'rgb(6 182 212 / 0.4)',
-		orange: 'rgb(249 115 22 / 0.4)',
-		gray: 'rgb(107 114 128 / 0.4)'
-	};
+	let colors = $derived(getColors(color));
 </script>
 
 <div class="relative h-[60vh] w-full overflow-hidden bg-gray-950">
 	<div class="absolute inset-0 z-0">
 		<div
 			class="absolute inset-0 bg-linear-to-b from-transparent via-transparent to-gray-950"
-			style="background-color: {colorMap[color] || colorMap.white}"
+			style="background-color: {colors.hero}"
 		></div>
 
 		<Space backgroundColor="transparent" class="h-full w-full opacity-80" />

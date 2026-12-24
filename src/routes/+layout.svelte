@@ -29,6 +29,6 @@
 
 {@render children()}
 
-<div class="w-full h-12 text-center mt-8 z-20 relative">
+<footer class="w-full py-6 text-center text-gray-400 mt-8 z-20 relative">
 	by ZombieNW with ❤️ {new Date().getFullYear()}
-</div>
+</footer>
