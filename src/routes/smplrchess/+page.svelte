@@ -15,11 +15,11 @@
 
 <ProjectHero img="./assets/smplrchess/logo.png" color="purple" />
 
-<div class="mx-4 md:mx-12 overflow-y-hidden">
+<div class="mx-4 md:mx-12 lg:w-2/3 lg:mx-auto">
 	<h1 class="text-6xl font-bold">SmplrChess</h1>
 
 	<h2 class="text-3xl font-bold mt-6 mb-2 text-gray-100">About</h2>
-	<p class="text-lg md:w-2/3 text-gray-300">
+	<p class="text-lg text-gray-300">
 		Chess has existed for over 1500 years. My past hubris damned me to create a chess app to battle
 		my trivial woes with other chess apps. Below is the result. I hope you like it. <br /> <br />
 		I may or may not plan on remaking it.
@@ -34,7 +34,7 @@
 	</div>
 
 	<h2 class="text-3xl font-bold mt-6 mb-2 text-gray-100">Download</h2>
-	<div class="md:w-2/3 mx-auto">
+	<div>
 		<DownloadCard
 			title="SmplrChess"
 			desc="Download from Github Releases - Android Only"

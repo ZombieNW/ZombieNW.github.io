@@ -15,9 +15,9 @@
 
 <IconLinks />
 
-<div class="mx-4 md:mx-12 overflow-y-hidden">
+<div class="mx-4 md:mx-12 lg:w-4/5 lg:mx-auto">
 	<a href="/projects" class="text-6xl font-bold">Projects</a>
-	<div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 m-8">
+	<div class="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3 my-8">
 		<ProjectCard
 			title="ArchOpen"
 			description="File association manager for RetroArch on Windows. Open games simpler and faster."
@@ -63,8 +63,8 @@
 	</div>
 	<a
 		href="/projects"
-		class="flex flex-col border-2 p-4 rounded-xl hover:scale-[103%] transition-all
-	duration-300 overflow-hidden bg-gray-800 border-gray-700 m-8 mb-20"
+		class="flex flex-col border-2 p-4 rounded-xl hover:-translate-y-2 transition-all
+	duration-300 overflow-hidden bg-gray-800 border-gray-700 my-8 mb-20"
 	>
 		<div class="flex">
 			<h1 class="text-4xl font-bold">More Projects</h1>
@@ -74,7 +74,7 @@
 
 	<a href="https://youtube.com/ZombieNW" class="text-6xl font-bold">Videos</a>
 
-	<div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 m-8 mb-20">
+	<div class="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3 my-8 mb-20">
 		{#each data.latestVideos as videoId}
 			<YouTubeVideo videoID={videoId} />
 		{/each}
@@ -82,14 +82,14 @@
 
 	<h1 class="text-6xl font-bold">About Me</h1>
 	<div class="w-full md:flex items-center justify-center">
-		<div class="flex justify-center items-center md:mx-12 md:w-1/4 w-full">
+		<div class="flex justify-center items-center md:mr-12 md:w-1/3 w-full">
 			<img
 				src="profile.png"
 				class="w-full mx-auto md:mx-0 -rotate-5 hover:rotate-5 transition-all duration-300"
 				alt="ZombieNW's avatar, also known as a Blob"
 			/>
 		</div>
-		<div class="md:w-1/2 md:m-0 m-4">
+		<div class="md:flex-1 md:m-0 m-4">
 			<h1 class="md:text-6xl text-4xl font-extrabold text-center md:text-left">
 				Hi, it's me, ZombieNW!
 			</h1>

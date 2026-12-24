@@ -17,11 +17,11 @@
 
 <ProjectHero title="ArchOpen" img="./assets/archopen/icon.png" color="blue" />
 
-<div class="mx-4 md:mx-12 overflow-y-hidden">
+<div class="mx-4 md:mx-12 lg:w-2/3 lg:mx-auto">
 	<h1 class="text-6xl font-bold">ArchOpen</h1>
 
 	<h2 class="text-3xl font-bold mt-6 mb-2 text-gray-100">About</h2>
-	<p class="text-lg md:w-2/3 text-gray-300">
+	<p class="text-lg text-gray-300">
 		Has this ever happened to you? You want to open a rom from file explorer, but emulators want a
 		bajillion cli parameters? Well, ArchOpen is here for you! It's a simple program that allows you
 		to open roms from file explorer by mapping a list of rom file extensions to their respective
@@ -29,7 +29,7 @@
 	</p>
 
 	<h2 class="text-3xl font-bold mt-6 mb-2 text-gray-100">Setup Instructions</h2>
-	<ul class="list-disc list-inside text-lg md:w-2/3 text-gray-300">
+	<ul class="list-disc list-inside text-lg text-gray-300">
 		<li>Download ArchOpen below.</li>
 		<li>Extract the zip file.</li>
 		<li class="md:indent-8 indent-4">Put the program in a safe place.</li>
@@ -47,7 +47,7 @@
 	</ul>
 
 	<h2 class="text-3xl font-bold mt-6 mb-2 text-gray-100">Download</h2>
-	<div class="md:w-2/3 mx-auto">
+	<div>
 		<DownloadCard
 			title="ArchOpen"
 			desc="Download from Github Releases"

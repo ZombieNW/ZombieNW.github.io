@@ -15,11 +15,11 @@
 
 <ProjectHero img="./assets/calcbattles/logo.png" color="red" title="CalcBattles" />
 
-<div class="mx-4 md:mx-12 overflow-y-hidden">
+<div class="mx-4 md:mx-12 lg:w-2/3 lg:mx-auto">
 	<h1 class="text-6xl font-bold">CalcBattles</h1>
 
 	<h2 class="text-3xl font-bold mt-6 mb-2 text-gray-100">About</h2>
-	<p class="text-lg md:w-2/3 text-gray-300">
+	<p class="text-lg text-gray-300">
 		CalcBattles is a fast-paced battle RPG for learning Calculus. Players fight monsters through
 		levels by answering flash cards. The game was made for a regional app development competition.
 	</p>
@@ -32,7 +32,7 @@
 	</div>
 
 	<h2 class="text-3xl font-bold mt-6 mb-2 text-gray-100">Download</h2>
-	<div class="md:w-2/3 mx-auto">
+	<div>
 		<DownloadCard
 			title="CalcBattles"
 			desc="Download from Github Releases - Android Only"

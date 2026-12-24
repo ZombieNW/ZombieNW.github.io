@@ -17,11 +17,11 @@
 
 <ProjectHero title="TradeShop" img="./assets/tradeshop/icon.png" color="blue" />
 
-<div class="mx-4 md:mx-12 overflow-y-hidden">
+<div class="mx-4 md:mx-12 lg:w-2/3 lg:mx-auto">
 	<h1 class="text-6xl font-bold">TradeShop</h1>
 
 	<h2 class="text-3xl font-bold mt-6 mb-2 text-gray-100">About</h2>
-	<p class="text-lg md:w-2/3 text-gray-300">
+	<p class="text-lg text-gray-300">
 		I am the "Forever DM" of Minecraft Server Admins. I've been server admin-ing for like 8 years.
 		Time and time again I've had to update someone else's mod or plugin because players want to play
 		on a specific version of the game. This time, I've decided to take matters into my own hadns by
@@ -30,14 +30,14 @@
 	</p>
 
 	<h2 class="text-3xl font-bold mt-6 mb-2 text-gray-100">Setup Instructions</h2>
-	<ul class="list-disc list-inside text-lg md:w-2/3 text-gray-300">
+	<ul class="list-disc list-inside text-lg text-gray-300">
 		<li>Download TradeShop for your server version.</li>
 		<li>Put .jar in /plugins folder.</li>
 		<li>Restart server.</li>
 		<li>Place sign on a container block (chest, barrel, shulker, etc).</li>
 		<li>
 			Type out following format <br />
-			<pre class="md:w-1/4"><code class="text-center"
+			<pre class="md:w-1/3"><code class="text-center"
 					>[Shop] <br />X ItemName<br />for <br />Y ItemName</code
 				></pre>
 		</li>
@@ -48,7 +48,7 @@
 		</li>
 		<li>
 			Alternatively! <br />
-			<pre class="md:w-1/4"><code class="text-center"
+			<pre class="md:w-1/3"><code class="text-center"
 					>[Shop] <br />X [Hand]<br />for <br />Y [Hand]</code
 				></pre>
 			Use [Hand] as a placeholder; then right click the sign with the items.
@@ -58,7 +58,7 @@
 	</ul>
 
 	<h2 class="text-3xl font-bold mt-6 mb-2 text-gray-100">Download</h2>
-	<div class="md:w-2/3 mx-auto">
+	<div>
 		<DownloadCard
 			title="TradeShop"
 			desc="Download from Modrinth"

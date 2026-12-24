@@ -14,11 +14,11 @@
 
 <ProjectHero title="Chipper-M8" img="./assets/chipperm8/icon.png" color="white" />
 
-<div class="mx-4 md:mx-12 overflow-y-hidden">
+<div class="mx-4 md:mx-12 lg:w-2/3 lg:mx-auto">
 	<h1 class="text-6xl font-bold">Chipper-M8</h1>
 
 	<h2 class="text-3xl font-bold mt-6 mb-2 text-gray-100">About</h2>
-	<p class="text-lg md:w-2/3 text-gray-300">
+	<p class="text-lg text-gray-300">
 		Chipper-M8 is a user-friendly Chip-8 "emulator". I wrote this as an exercise for emulator
 		development. Additionally, some hobby chip-8 emulators are CLI launch only, so with this one I
 		tried adding a friendly interface. <br /> <br />Chip-8 is a "language"/"fantasy console" from
@@ -27,7 +27,7 @@
 	</p>
 
 	<h2 class="text-3xl font-bold mt-6 mb-2 text-gray-100">Setup Instructions</h2>
-	<ul class="list-disc list-inside text-lg md:w-2/3 text-gray-300">
+	<ul class="list-disc list-inside text-lg text-gray-300">
 		<li>Download Chipper-M8 below.</li>
 		<li>Open Chipper-M8 executable.</li>
 		<li>File > Open ROM</li>
@@ -35,7 +35,7 @@
 	</ul>
 
 	<h2 class="text-3xl font-bold mt-6 mb-2 text-gray-100">Download</h2>
-	<div class="md:w-2/3 mx-auto">
+	<div>
 		<DownloadCard
 			title="Chipper-M8"
 			desc="Download from Github Releases"
