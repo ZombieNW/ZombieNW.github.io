@@ -13,7 +13,7 @@
 <div class="mx-4 md:mx-12 lg:w-2/3 lg:mx-auto mt-20">
 	<h1 class="text-6xl font-bold">Projects</h1>
 	<p class="text-lg text-gray-300">A more complete list of things I've made.</p>
-	<div class="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3 m-8">
+	<div class="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3 my-8">
 		<ProjectCard
 			title="ArchOpen"
 			description="File association manager for RetroArch on Windows. Open games simpler and faster."
