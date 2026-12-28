@@ -1,0 +1,1 @@
+import{S as e,l as r,w as n}from"../chunks/DrMmGjns.js";import{t}from"../chunks/DB03x7TM.js";var i=n(`<meta http-equiv="refresh" content="0;URL=https://zombienw.com"/>`);function a(n){r(`1bv7ezn`,r=>{var n=i();e(r,n)}),t(n,{image:`/banner.png`,largeImage:!0,color:`purple`})}export{a as component};

@@ -1,1 +1,0 @@
-import{Y as e}from"./B5Ru9YKU.js";e();

@@ -1,0 +1,1 @@
+import{S as e,l as r,w as n}from"../chunks/DrMmGjns.js";import{t}from"../chunks/DB03x7TM.js";var i=n(`<meta http-equiv="refresh" content="0;URL=http://store.zombienw.com"/>`);function a(n){r(`1vodbqu`,r=>{var n=i();e(r,n)}),t(n,{title:`ZombieNW Store`,description:`The official ZombieNW store.`,color:`blue`})}export{a as component};
