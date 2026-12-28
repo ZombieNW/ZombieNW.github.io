@@ -2,13 +2,16 @@
 	import ProjectHero from '#lib/components/ProjectHero.svelte';
 	import Header from '#lib/components/Header.svelte';
 	import PlayIFrame from '#lib/components/PlayIFrame.svelte';
+	import Meta from '#lib/components/Meta.svelte';
 </script>
 
-<svelte:head>
-	<title>Poker Machine - ZombieNW</title>
-	<meta property="og:title" content="Poker Machine | ZombieNW" />
-	<meta property="og:description" content="Video Poker game made in Godot." />
-</svelte:head>
+<Meta
+	title="Poker Machine"
+	description="Video poker cabinet software made in Godot. Play it online!"
+	image="/assets/poker/icon.png"
+	path="/poker"
+	color="green"
+/>
 
 <Header />
 

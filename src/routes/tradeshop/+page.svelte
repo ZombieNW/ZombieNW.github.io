@@ -2,16 +2,16 @@
 	import ProjectHero from '#lib/components/ProjectHero.svelte';
 	import Header from '#lib/components/Header.svelte';
 	import DownloadCard from '#lib/components/DownloadCard.svelte';
+	import Meta from '#lib/components/Meta.svelte';
 </script>
 
-<svelte:head>
-	<title>TradeShop - ZombieNW</title>
-	<meta property="og:title" content="Tradeshop | ZombieNW" />
-	<meta
-		property="og:description"
-		content="A simple, no-nonsense trade shop chest plugin for Minecraft Paper."
-	/>
-</svelte:head>
+<Meta
+	title="TradeShop"
+	description="A simple, no-nonsense trade shop chest plugin for Minecraft Paper."
+	image="/assets/tradeshop/icon.png"
+	path="/tradeshop"
+	color="amber"
+/>
 
 <Header />
 

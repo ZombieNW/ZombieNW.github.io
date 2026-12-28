@@ -3,13 +3,16 @@
 	import Header from '#lib/components/Header.svelte';
 	import YouTubeVideo from '#lib/components/YouTubeVideo.svelte';
 	import Button from '#lib/components/Button.svelte';
+	import Meta from '#lib/components/Meta.svelte';
 </script>
 
-<svelte:head>
-	<title>Dolos Daily - ZombieNW</title>
-	<meta property="og:title" content="Dolos Daily | ZombieNW" />
-	<meta property="og:description" content="A proof-of-concept AI-Generated fake news website." />
-</svelte:head>
+<Meta
+	title="Dolos Daily"
+	description="A proof-of-concept AI-generated fake news website."
+	image="/assets/dolosdaily/logo.png"
+	path="/dolosdaily"
+	color="white"
+/>
 
 <Header />
 

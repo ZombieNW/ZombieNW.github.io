@@ -2,13 +2,16 @@
 	import ProjectHero from '#lib/components/ProjectHero.svelte';
 	import Header from '#lib/components/Header.svelte';
 	import DownloadCard from '#lib/components/DownloadCard.svelte';
+	import Meta from '#lib/components/Meta.svelte';
 </script>
 
-<svelte:head>
-	<title>Retro Tennis - ZombieNW</title>
-	<meta property="og:title" content="Retro Tennis | ZombieNW" />
-	<meta property="og:description" content="A series of homebrew arcade game clones for the Wii." />
-</svelte:head>
+<Meta
+	title="Retro Tennis"
+	description="A series of homebrew arcade game clones for the Wii."
+	image="/assets/retro/logo.png"
+	path="/retro"
+	color="green"
+/>
 
 <Header />
 

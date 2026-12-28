@@ -1,13 +1,16 @@
 <script>
 	import ProjectCard from '#lib/components/ProjectCard.svelte';
 	import Header from '#lib/components/Header.svelte';
+	import Meta from '#lib/components/Meta.svelte';
 </script>
 
-<svelte:head>
-	<title>Projects - ZombieNW</title>
-	<meta property="og:title" content="Projects | ZombieNW" />
-	<meta property="og:description" content="A more complete list of things I've made." />
-</svelte:head>
+<Meta
+	title="Projects"
+	description="A more complete list of things I've made."
+	image="/logo.png"
+	path="/projects"
+	color="purple"
+/>
 
 <Header />
 <div class="mx-4 md:mx-12 lg:w-4/5 lg:mx-auto mt-24">

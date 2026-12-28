@@ -2,16 +2,16 @@
 	import ProjectHero from '#lib/components/ProjectHero.svelte';
 	import Header from '#lib/components/Header.svelte';
 	import DownloadCard from '#lib/components/DownloadCard.svelte';
+	import Meta from '#lib/components/Meta.svelte';
 </script>
 
-<svelte:head>
-	<title>ArchOpen - ZombieNW</title>
-	<meta property="og:title" content="ArchOpen | ZombieNW" />
-	<meta
-		property="og:description"
-		content="Windows Explorer file extension launcher for RetroArch."
-	/>
-</svelte:head>
+<Meta
+	title="ArchOpen"
+	description="Windows Explorer file extension launcher for RetroArch."
+	image="/assets/archopen/icon.png"
+	path="/archopen"
+	color="blue"
+/>
 
 <Header />
 

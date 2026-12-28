@@ -2,13 +2,16 @@
 	import ProjectHero from '#lib/components/ProjectHero.svelte';
 	import Header from '#lib/components/Header.svelte';
 	import DownloadCard from '#lib/components/DownloadCard.svelte';
+	import Meta from '#lib/components/Meta.svelte';
 </script>
 
-<svelte:head>
-	<title>Chipper-M8 - ZombieNW</title>
-	<meta property="og:title" content="Chipper-M8 | ZombieNW" />
-	<meta property="og:description" content="A user friendly Chip-8 emulator for Windows." />
-</svelte:head>
+<Meta
+	title="Chipper-M8"
+	description="A user-friendly Chip-8 emulator for Windows."
+	image="/assets/chipperm8/icon.png"
+	path="/chipperm8"
+	color="white"
+/>
 
 <Header />
 

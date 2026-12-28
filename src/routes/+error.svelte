@@ -1,8 +1,11 @@
 <script>
 	import Space from '#lib/components/Space.svelte';
 	import Header from '#lib/components/Header.svelte';
+	import Meta from '#lib/components/Meta.svelte';
 	import { page } from '$app/state';
 </script>
+
+<Meta title={String(page.status)} description={page.error?.message || 'Page not found.'} />
 
 <Header />
 

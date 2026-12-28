@@ -3,13 +3,12 @@
 	import Header from '#lib/components/Header.svelte';
 	import YouTubeVideo from '#lib/components/YouTubeVideo.svelte';
 	import ProjectCard from '#lib/components/ProjectCard.svelte';
+	import Meta from '#lib/components/Meta.svelte';
 
 	let { data } = $props();
 </script>
 
-<svelte:head>
-	<title>ZombieNW</title>
-</svelte:head>
+<Meta image="/banner.png" largeImage color="purple" />
 
 <Header />
 

@@ -2,13 +2,16 @@
 	import ProjectHero from '#lib/components/ProjectHero.svelte';
 	import Header from '#lib/components/Header.svelte';
 	import DownloadCard from '#lib/components/DownloadCard.svelte';
+	import Meta from '#lib/components/Meta.svelte';
 </script>
 
-<svelte:head>
-	<title>CalcBattles - ZombieNW</title>
-	<meta property="og:title" content="CalcBattles | ZombieNW" />
-	<meta property="og:description" content="A fast-paced Calculus battle RPG for Android." />
-</svelte:head>
+<Meta
+	title="CalcBattles"
+	description="A fast-paced Calculus battle RPG for Android."
+	image="/assets/calcbattles/logo.png"
+	path="/calcbattles"
+	color="red"
+/>
 
 <Header />
 
